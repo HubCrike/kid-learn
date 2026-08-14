@@ -1,0 +1,8 @@
+name = "kid-learn"
+main = "worker.js"
+compatibility_date = "2024-09-23"
+
+# 将 public/ 目录作为静态资源由 Worker 托管
+[assets]
+directory = "./public"
+binding = "ASSETS"

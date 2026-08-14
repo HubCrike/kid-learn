@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>快乐小学堂 · 幼升小互动学习</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=ZCOOL+KuaiLe&family=Baloo+2:wght@600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/style.css" />
+</head>
+<body>
+  <canvas id="confetti"></canvas>
+
+  <header class="topbar">
+    <button class="home-btn" id="home-btn" title="回到首页">🏠</button>
+    <div class="app-title">🌈 快乐小学堂</div>
+    <div class="topbar-right">
+      <div class="points-badge" id="points-badge">⭐ 0</div>
+      <button class="medal-btn" id="medal-btn" title="我的勋章">🏅</button>
+    </div>
+  </header>
+
+  <main id="app">
+    <!-- 首页 -->
+    <section class="screen active" id="screen-home">
+      <div class="welcome">👋 你好呀，小勇士！今天想学点什么呢？</div>
+      <div class="module-grid">
+        <button class="module-card c-char" data-go="char">
+          <div class="mc-emoji">📝</div>
+          <div class="mc-name">汉字乐园</div>
+          <div class="mc-sub">看图画 · 学笔顺</div>
+        </button>
+        <button class="module-card c-pinyin" data-go="pinyin">
+          <div class="mc-emoji">🔤</div>
+          <div class="mc-name">拼音王国</div>
+          <div class="mc-sub">听发音 · 跟读练</div>
+        </button>
+        <button class="module-card c-english" data-go="english">
+          <div class="mc-emoji">🔡</div>
+          <div class="mc-name">英语小屋</div>
+          <div class="mc-sub">看图文 · 趣味读</div>
+        </button>
+        <button class="module-card c-math" data-go="math">
+          <div class="mc-emoji">➕</div>
+          <div class="mc-name">数学闯关</div>
+          <div class="mc-sub">拖一拖 · 算一算</div>
+        </button>
+      </div>
+    </section>
+
+    <!-- 汉字 -->
+    <section class="screen" id="screen-char"></section>
+    <!-- 拼音 -->
+    <section class="screen" id="screen-pinyin"></section>
+    <!-- 英语 -->
+    <section class="screen" id="screen-english"></section>
+    <!-- 数学 -->
+    <section class="screen" id="screen-math"></section>
+    <!-- 勋章 -->
+    <section class="screen" id="screen-medals"></section>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/hanzi-writer@3.5/dist/hanzi-writer.min.js"></script>
+  <script src="./js/data.js"></script>
+  <script src="./js/audio.js"></script>
+  <script src="./js/reward.js"></script>
+  <script src="./js/characters.js"></script>
+  <script src="./js/pinyin.js"></script>
+  <script src="./js/english.js"></script>
+  <script src="./js/math.js"></script>
+  <script src="./js/app.js"></script>
+</body>
+</html>
